@@ -1,4 +1,4 @@
-# Fertiliser Retail Management System
+# Fertiliser Retail Management System.
 
 A web application for managing fertiliser retail operations including sales, purchases, inventory management, customer and supplier management.
 
