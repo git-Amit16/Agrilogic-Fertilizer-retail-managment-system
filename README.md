@@ -4,7 +4,7 @@ A web application for managing fertiliser retail operations including sales, pur
 
 ## Technology Stack
 - Frontend: HTML, CSS
-- Backend: Python ,Flask
+- Backend: Python Flask
 - Database: MySQL
 
 ## Features
